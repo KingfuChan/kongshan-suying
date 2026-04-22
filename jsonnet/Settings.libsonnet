@@ -80,12 +80,12 @@
   # 26-左移  27-右移
   #
   # 将上述代号填入下面的数组即可
-  toolbarSlideButtons: [ 23, 8, 24, 25, 20, 9, 3, 17, 14, 13 ],
+  toolbarSlideButtons: [ 17, 8, 9, 23, 24, 25, 12, 10 ],
 
   # 滑动按钮区域占几个按键宽度
   toolbarSlideButtonsMaxCount: {
-    portrait: 4,  # 竖屏
-    landscape: 6,  # 横屏
+    portrait: 6,  # 竖屏
+    landscape: 8,  # 横屏
   },
 
 
@@ -96,7 +96,7 @@
 
   # 主题色
   # 0-无  1-红色  2-绿色  3-橙色  4-蓝色  5-紫色
-  accentColor: 3,
+  accentColor: 1,
 
 
   # 中文模式下，字母键是否大写显示
