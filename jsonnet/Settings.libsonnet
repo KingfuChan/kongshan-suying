@@ -28,7 +28,7 @@
   # default : 元书自带的符号键盘
   # row : 行式符号布局
   # classified : 分类符号布局
-  symbolicLayout: 'default',
+  symbolicLayout: 'classified',
 
 
   # 输入时空格键上的内容，支持固定内容和变量
@@ -87,7 +87,7 @@
   # 26-左移  27-右移
   #
   # 将上述代号填入下面的数组即可
-  toolbarSlideButtons: [ 17, 8, 9, 23, 24, 25, 12, 10 ],
+  toolbarSlideButtons: [ 8, 9, 24, 25, 23, 12, 17, 10 ],
 
   # 滑动按钮区域占几个按键宽度
   toolbarSlideButtonsMaxCount: {
